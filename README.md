@@ -23,4 +23,4 @@ Expected: staff HTTPS, branch HTTPS and management SSH permitted; guest access a
 - [Equivalent illustrative IOS ACL](config/server-acl.ios)
 - [Packet Tracer build and verification plan](docs/lab.md)
 
-This is new AI-assisted reconstruction, not an original Packet Tracer submission. The Python model tests stateless intended ACL behavior only, not routing, reverse traffic, TCP state, or Cisco emulation. Live routing and IOS validation are pending.
+This is new reconstruction, not an original Packet Tracer submission. The Python model tests stateless intended ACL behavior only, not routing, reverse traffic, TCP state, or Cisco emulation. Live routing and IOS validation are pending.

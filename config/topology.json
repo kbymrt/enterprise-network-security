@@ -1,0 +1,16 @@
+{
+ "segments":{"staff":"10.60.10.0/24","servers":"10.60.20.0/24","guest":"10.60.30.0/24","branch":"10.60.40.0/24","management":"10.60.50.0/24"},
+ "acl":[
+  {"action":"permit","source":"10.60.10.0/24","destination":"10.60.20.0/24","protocol":"tcp","port":443},
+  {"action":"permit","source":"10.60.50.0/24","destination":"10.60.20.0/24","protocol":"tcp","port":22},
+  {"action":"permit","source":"10.60.40.0/24","destination":"10.60.20.0/24","protocol":"tcp","port":443},
+  {"action":"deny","source":"0.0.0.0/0","destination":"0.0.0.0/0","protocol":"any"}
+ ],
+ "flows":[
+  {"name":"Staff web","source":"10.60.10.10","destination":"10.60.20.10","protocol":"tcp","port":443,"expected":true},
+  {"name":"Guest web","source":"10.60.30.10","destination":"10.60.20.10","protocol":"tcp","port":443,"expected":false},
+  {"name":"Management SSH","source":"10.60.50.10","destination":"10.60.20.10","protocol":"tcp","port":22,"expected":true},
+  {"name":"Staff SSH","source":"10.60.10.10","destination":"10.60.20.10","protocol":"tcp","port":22,"expected":false},
+  {"name":"Branch web","source":"10.60.40.10","destination":"10.60.20.10","protocol":"tcp","port":443,"expected":true}
+ ]
+}

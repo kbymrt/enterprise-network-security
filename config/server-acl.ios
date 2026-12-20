@@ -1,0 +1,7 @@
+! Example outbound ACL on router interface leading to servers.
+ip access-list extended SERVER-INBOUND
+ permit tcp 10.60.10.0 0.0.0.255 10.60.20.0 0.0.0.255 eq 443
+ permit tcp 10.60.50.0 0.0.0.255 10.60.20.0 0.0.0.255 eq 22
+ permit tcp 10.60.40.0 0.0.0.255 10.60.20.0 0.0.0.255 eq 443
+ deny ip any any log
+! Bind outbound to the server-facing interface only after checking traffic requirements.

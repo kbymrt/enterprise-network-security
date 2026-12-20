@@ -1,0 +1,9 @@
+test_default_deny (test_validate.Tests.test_default_deny) ... ok
+test_expected_flows (test_validate.Tests.test_expected_flows) ... ok
+test_order (test_validate.Tests.test_order) ... ok
+test_overlap (test_validate.Tests.test_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

@@ -1,0 +1,5 @@
+Staff web: PERMIT
+Guest web: DENY
+Management SSH: PERMIT
+Staff SSH: DENY
+Branch web: PERMIT
